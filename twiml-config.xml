@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Response>
+  <Gather 
+    input="speech" 
+    timeout="5" 
+    action="https://your-ngrok-url.ngrok.io/voice" 
+    method="POST"
+    speechTimeout="auto"
+    language="en-US">
+    <Say voice="alice">Hello! I'm your AI assistant. How can I help you today?</Say>
+  </Gather>
+  
+  <!-- Fallback if no speech detected -->
+  <Say voice="alice">I didn't hear anything. Please try calling again.</Say>
+</Response> 

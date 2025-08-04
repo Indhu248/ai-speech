@@ -1,0 +1,27 @@
+{
+  "name": "auto-call",
+  "version": "1.0.0",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "setup": "node setup.js"
+  },
+  "keywords": ["twilio", "openai", "elevenlabs", "voice", "ai", "assistant"],
+  "author": "",
+  "license": "ISC",
+  "description": "AI voice call assistant using Twilio, OpenAI GPT-4o, and ElevenLabs TTS",
+  "dependencies": {
+    "axios": "^1.11.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "multer": "^2.0.2",
+    "openai": "^5.11.0",
+    "twilio": "^5.8.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
